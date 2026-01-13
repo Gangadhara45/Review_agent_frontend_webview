@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ReviewAgent</string>
+    <string name="title_activity_main">ReviewAgent</string>
+    <string name="package_name">com.reviewagent.app</string>
+    <string name="custom_url_scheme">com.reviewagent.app</string>
+</resources>
